@@ -2,9 +2,9 @@
 
 Salut ! Moi c'est Alexandre.
 
-Après une expérience intense à l'étranger dans le football américain, je suis de retour à 100% dans le développement avec une discipline de fer. Avant d'accélérer avec des frameworks modernes (comme Laravel), j'ai voulu consolider mes fondamentaux.
+Après une expérience intense à l'étranger dans le football américain, je suis de retour à 100% dans le développement plus motivé que jamais. Avant d'accélérer avec des frameworks modernes (comme Laravel), j'ai voulu consolider mes fondamentaux.
 
-Ce projet n'utilise aucune "magie". C'est un système MVC robuste, codé de A à Z en **PHP natif (Vanilla)**, pour démontrer ma compréhension de l'architecture backend et des bases de données relationnelles.
+Ce projet est un système MVC , codé de A à Z en **PHP natif (Vanilla)**, pour démontrer ma compréhension de l'architecture backend et des bases de données relationnelles.
 
 ## 🛠️ Concepts Techniques Maîtrisés
 - **Architecture MVC** construite "from scratch" avec un routeur personnalisé.
